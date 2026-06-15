@@ -10,6 +10,14 @@ apps/api/.env
 apps/pocketbase/pb_data/
 apps/pocketbase/.pocketbase-version
 apps/pocketbase/pocketbase
+apps/pocketbase/pocketbase.exe
+apps/pocketbase/.env
+apps/pocketbase/pb_data.bak/
+apps/pocketbase/CHANGELOG.md
+apps/pocketbase/LICENSE.md
+
+# API env file
+apps/api/.env
 
 # Logs
 npm-debug.log*

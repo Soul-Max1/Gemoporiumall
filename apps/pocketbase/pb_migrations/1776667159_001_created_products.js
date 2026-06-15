@@ -67,16 +67,11 @@ migrate((app) => {
                 "primaryKey": false,
                 "required": false,
                 "system": false,
-                "type": "select",
-                "maxSelect": 1,
-                "values": [
-                      "rings",
-                      "necklaces",
-                      "bracelets",
-                      "earrings",
-                      "gemstones",
-                      "other"
-                ]
+                "type": "text",
+                "autogeneratePattern": "",
+                "max": 0,
+                "min": 0,
+                "pattern": ""
           },
           {
                 "hidden": false,
